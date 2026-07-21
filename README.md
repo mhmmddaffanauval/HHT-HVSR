@@ -127,7 +127,7 @@ The workflow illustrates the complete HHT-HVSR processing chain, from importing 
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/HHT-HVSR.git
+git clone https://github.com/mhmmddaffanauval/HHT-HVSR.git
 ```
 
 Move into the project directory
@@ -136,7 +136,27 @@ Move into the project directory
 cd HHT-HVSR
 ```
 
-Install the required Python packages
+Create a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+Activate the virtual environment
+
+**Windows**
+
+```bash
+.venv\Scripts\activate
+```
+
+**Linux/macOS**
+
+```bash
+source .venv/bin/activate
+```
+
+Install the required packages
 
 ```bash
 pip install -r requirements.txt
