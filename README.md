@@ -178,7 +178,8 @@ HHT-HVSR/
 │   └── main_gui.py
 │
 ├── examples/
-│   └── sample_data/
+│   ├── sample_data/
+│   └── sample_result/
 │
 ├── docs/
 │   ├── screenshots/
@@ -188,6 +189,7 @@ HHT-HVSR/
 ├── LICENSE
 ├── README.md
 ├── requirements.txt
+├── CITATION.cff
 └── CHANGELOG.md
 ```
 
