@@ -1,0 +1,8 @@
+numpy>=1.26
+scipy>=1.15
+matplotlib>=3.10
+pandas>=2.3
+obspy>=1.4
+EMD-signal>=1.5
+customtkinter>=5.2
+Pillow>=11.2
